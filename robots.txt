@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wbs21.github.io/swingmemo/sitemap.xml
+Sitemap: https://wbs21.github.io/torven/sitemap.xml

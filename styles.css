@@ -131,6 +131,13 @@ textarea {
   color: var(--ink);
 }
 
+.brand-logo {
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  border-radius: 7px;
+}
+
 .brand-ball {
   position: relative;
   width: 25px;
@@ -1117,6 +1124,20 @@ textarea {
   font-size: 0.68rem;
 }
 
+.meta-line a {
+  color: var(--forest);
+  text-decoration: none;
+}
+
+.meta-line a:hover,
+.meta-line a[aria-current="page"] {
+  color: var(--ink);
+}
+
+.meta-line a[aria-current="page"] {
+  font-weight: 700;
+}
+
 .legal-layout {
   display: grid;
   grid-template-columns: 220px minmax(0, 760px);
@@ -1422,7 +1443,7 @@ textarea {
     gap: 15px;
   }
 
-  .nav-links a:first-child {
+  .nav-links .nav-features {
     display: none;
   }
 
@@ -1553,5 +1574,41 @@ textarea {
   *::before,
   *::after {
     transition-duration: 0.01ms !important;
+  }
+}
+
+
+/* Localized homepage typography */
+.nav-links a {
+  white-space: nowrap;
+}
+
+html[lang="zh-Hans"] .hero h1,
+html[lang="zh-Hans"] .page-hero h1 {
+  font-size: clamp(2.2rem, 9vw, 3.8rem);
+  line-height: 1.16;
+  letter-spacing: -0.02em;
+}
+
+html[lang="zh-Hans"] .hero h1 em {
+  font-style: normal;
+}
+
+@media (max-width: 700px) {
+  .nav {
+    gap: 10px;
+  }
+
+  .nav-links {
+    gap: 8px;
+  }
+
+  .nav-links a {
+    font-size: 0.76rem;
+  }
+
+  .nav-links .lang-link,
+  .nav-links .nav-pro {
+    display: none;
   }
 }
